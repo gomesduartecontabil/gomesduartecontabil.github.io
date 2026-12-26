@@ -538,7 +538,8 @@
 
         #gd-slide-1:checked ~ .gd-pill-labels label[for="gd-slide-1"],
         #gd-slide-2:checked ~ .gd-pill-labels label[for="gd-slide-2"],
-        #gd-slide-3:checked ~ .gd-pill-labels label[for="gd-slide-3"] {
+        #gd-slide-3:checked ~ .gd-pill-labels label[for="gd-slide-3"],
+        #gd-slide-4:checked ~ .gd-pill-labels label[for="gd-slide-4"] {
           background: #1a202c;
           color: #ffffff;
           border-color: #1a202c;
@@ -550,7 +551,8 @@
         }
         #gd-slide-1:checked ~ .gd-slides-wrapper #panel-1,
         #gd-slide-2:checked ~ .gd-slides-wrapper #panel-2,
-        #gd-slide-3:checked ~ .gd-slides-wrapper #panel-3 {
+        #gd-slide-3:checked ~ .gd-slides-wrapper #panel-3,
+        #gd-slide-4:checked ~ .gd-slides-wrapper #panel-4 {
           display: flex;
         }
 
@@ -559,19 +561,19 @@
           to { opacity: 1; transform: translateY(0); }
         }
 
-        /* No celular: 3 colunas fixas lado a lado sem deslizar */
+        /* No celular: grade 2x2 fixa para não espremer os 4 botões */
         @media (max-width: 768px) {
           #article02-3 .gd-pill-labels {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 6px;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
             margin-bottom: 1.5rem;
           }
           #article02-3 .gd-pill-labels label {
-            font-size: 0.75rem;
-            padding: 8px 4px;
+            font-size: 0.82rem;
+            padding: 10px 8px;
             text-align: center;
-            line-height: 1.2;
+            line-height: 1.25;
             white-space: normal;
             display: flex;
             align-items: center;
@@ -591,48 +593,85 @@
         <input type="radio" name="gd-destaques" id="gd-slide-1" checked>
         <input type="radio" name="gd-destaques" id="gd-slide-2">
         <input type="radio" name="gd-destaques" id="gd-slide-3">
+        <input type="radio" name="gd-destaques" id="gd-slide-4">
 
         <div class="gd-pill-labels">
-          <label for="gd-slide-1">1. Estratégia Tributária</label>
-          <label for="gd-slide-2">2. Lucro e Expansão</label>
-          <label for="gd-slide-3">3. Contabilidade Digital</label>
+          <label for="gd-slide-1">1. Gestão Contábil</label>
+          <label for="gd-slide-2">2. Planejamento Tributário</label>
+          <label for="gd-slide-3">3. Dep. Pessoal e Financeiro</label>
+          <label for="gd-slide-4">4. Imposto de Renda</label>
         </div>
 
-        <div class="gd-slides-wrapper">
+                <div class="gd-slides-wrapper">
           
-          <div class="row justify-content-center gd-slide-panel" id="panel-1" style="align-items: center;">
-            <div class="col-12 col-lg-6 item-mb">
+          <div class="row justify-content-center gd-slide-panel" id="panel-1" style="align-items: flex-start;">
+            <div class="col-12 col-lg-5 item-mb">
               <div class="image-wrapper">
-                <img src="assets/images/3-imagem-de-sessao-3-2.webp" alt="Gráficos analíticos e documentos de planejamento estratégico" width="600" height="450" loading="lazy" style="border-radius: 12px;">
+                <img src="assets/images/3-imagem-de-sessao-3-2.webp" alt="Gráficos analíticos e gestão contábil em Resende" width="600" height="450" loading="lazy" style="border-radius: 12px; width: 100%; height: auto;">
               </div>
             </div>
-            <div class="col-12 col-lg-6 item-mb">
-              <h2 class="mb-4 display-2"><strong>Crescimento Não é Sorte. É Estratégia.</strong></h2>
-              <p class="mb-4 display-5" style="color: #1a1a1a;">Oferecemos planejamento tributário avançado para empresas em Resende - RJ, visando a redução legal de impostos no Simples Nacional e Lucro Presumido, com acompanhamento próximo e especializado.</p>
+            <div class="col-12 col-lg-7 item-mb">
+              <h2 class="mb-3 display-2" style="font-size: 1.8rem;"><strong>Gestão Contábil e Regimes Tributários em Resende</strong></h2>
+              <p class="mb-0 display-7" style="color: #1a1a1a; line-height: 1.6;">
+                • <strong>Contabilidade para Simples Nacional e Lucro Presumido:</strong> Apuração precisa de guias de impostos (DAS, PIS, COFINS, IRPJ, CSLL) com monitoramento contínuo para evitar bitributação.<br><br>
+                • <strong>Contabilidade para Médicos e Profissionais da Saúde:</strong> Redução tributária legal para clínicas médicas, consultórios odontológicos e profissionais liberais da saúde nas Agulhas Negras.<br><br>
+                • <strong>Contabilidade para Advogados:</strong> Estruturação societária de Sociedade Unipessoal de Advocacia para emissão de notas fiscais com a menor carga tributária permitida por lei.<br><br>
+                • <strong>Contabilidade Digital e Consultoria Online:</strong> Integração de plataformas tecnológicas modernas para envio ágil de documentos, emissão simplificada de notas e atendimento via WhatsApp.<br><br>
+                • <strong>Escrituração Contábil e Fiscal:</strong> Organização minuciosa de balancetes, livros fiscais, Demonstração do Resultado do Exercício (DRE) e obrigações acessórias do SPED.
+              </p>
             </div>
           </div>
 
-          <div class="row justify-content-center gd-slide-panel" id="panel-2" style="align-items: center;">
-            <div class="col-12 col-lg-6 item-mb">
+          <div class="row justify-content-center gd-slide-panel" id="panel-2" style="align-items: flex-start;">
+            <div class="col-12 col-lg-5 item-mb">
               <div class="image-wrapper">
-                <img src="assets/images/banner-1920-site-3.webp" alt="Profissionais analisando relatórios e oportunidades contábeis" width="665" height="374" loading="lazy" style="border-radius: 12px;">
+                <img src="assets/images/banner-1920-site-3.webp" alt="Profissionais analisando planejamento tributário em Resende" width="665" height="374" loading="lazy" style="border-radius: 12px; width: 100%; height: auto;">
               </div>
             </div>
-            <div class="col-12 col-lg-6 item-mb">
-              <h2 class="mb-4 display-2"><strong>Transformamos Números em Oportunidades.</strong></h2>
-              <p class="mb-4 display-5" style="color: #1a1a1a;">Analisamos profundamente a operação do seu negócio para gerar economia fiscal, aumento real da margem de lucro e novas oportunidades de expansão no mercado do Sul Fluminense.</p>
+            <div class="col-12 col-lg-7 item-mb">
+              <h2 class="mb-3 display-2" style="font-size: 1.8rem;"><strong>Estratégia e Planejamento Tributário em Resende</strong></h2>
+              <p class="mb-0 display-7" style="color: #1a1a1a; line-height: 1.6;">
+                Não pague mais impostos do que o estritamente necessário. Nosso escritório analisa minuciosamente a operação da sua empresa em Resende - RJ para desenhar estratégias tributárias personalizadas, visando maximizar suas margens de lucro e garantir total proteção fiscal perante a Receita Federal.<br><br>
+                • <strong>Planejamento Tributário para Empresas e Pessoa Física:</strong> Identificação de pagamentos indevidos ou a maior de tributos federais e estaduais, com foco em regimes monofásicos para comércios de Resende.<br><br>
+                • <strong>Auditoria Contábil e Correção de Erros Fiscais:</strong> Revisão detalhada de livros fiscais e históricos de declarações para prevenir multas e eliminar inconsistências antes de fiscalizações.<br><br>
+                • <strong>Assessoria na Emissão de Notas Fiscais:</strong> Suporte na configuração de códigos de serviços, alíquotas de ISSQN municipais e regras de ICMS para evitar bitributação ou emissões erradas.<br><br>
+                • <strong>Consultoria Tributária para Novos Negócios:</strong> Estudo prévio de viabilidade fiscal para novos investimentos na Região das Agulhas Negras, garantindo um início corporativo seguro e otimizado.
+              </p>
             </div>
           </div>
 
-          <div class="row justify-content-center gd-slide-panel" id="panel-3" style="align-items: center;">
-            <div class="col-12 col-lg-6 item-mb">
+                    <div class="row justify-content-center gd-slide-panel" id="panel-3" style="align-items: flex-start;">
+            <div class="col-12 col-lg-5 item-mb">
               <div class="image-wrapper">
-                <img src="assets/images/1-imagem-de-sessao-3.webp" alt="Interface de software moderno de contabilidade digital" width="600" height="450" loading="lazy" style="border-radius: 12px;">
+                <img src="assets/images/1-imagem-de-sessao-3.webp" alt="Software de departamento pessoal e gestão financeira em Resende" width="600" height="450" loading="lazy" style="border-radius: 12px; width: 100%; height: auto;">
               </div>
             </div>
-            <div class="col-12 col-lg-6 item-mb">
-              <h2 class="mb-4 display-2"><strong>O Novo Padrão em Contabilidade Digital.</strong></h2>
-              <p class="mb-4 display-5" style="color: #1a1a1a;">Unimos atendimento ágil via WhatsApp, tecnologia de ponta e foco total em performance. Nosso escritório em Resende não entrega apenas relatórios — entrega vantagem competitiva para o seu negócio.</p>
+            <div class="col-12 col-lg-7 item-mb">
+              <h2 class="mb-3 display-2" style="font-size: 1.8rem;"><strong>Departamento Pessoal e Financeiro em Resende</strong></h2>
+              <p class="mb-0 display-7" style="color: #1a1a1a; line-height: 1.6;">
+                Gerencie seus colaboradores com total tranquilidade e segurança jurídica. Cuidamos de toda a burocracia trabalhista e previdenciária da sua empresa em Resende - RJ, garantindo conformidade com a legislação do trabalho e fornecendo suporte analítico para a saúde financeira do seu negócio.<br><br>
+                • <strong>Gestão de Folha de Pagamento e eSocial:</strong> Processamento mensal de salários, pró-labore, emissão de guias de FGTS, INSS e envio rigoroso de eventos ao eSocial sem atrasos.<br><br>
+                • <strong>Análise Financeira de Planos de Negócios:</strong> Avaliação técnica de fluxo de caixa, custos fixos e variáveis para assegurar a sustentabilidade financeira de empresas no Sul Fluminense.<br><br>
+                • <strong>Assistência em Negociação de Dívidas Tributárias:</strong> Suporte especializado no levantamento e parcelamento de débitos fiscais acumulados junto à Procuradoria-Geral da Fazenda Nacional.<br><br>
+                • <strong>Processamento de Reembolsos e Taxas:</strong> Controle minucioso de conciliações, despesas reembolsáveis e acompanhamento de guias de recolhimento tributário obrigatório.
+              </p>
+            </div>
+          </div>
+
+          <div class="row justify-content-center gd-slide-panel" id="panel-4" style="align-items: flex-start;">
+            <div class="col-12 col-lg-5 item-mb">
+              <div class="image-wrapper">
+                <img src="assets/images/3-imagem-de-sessao-3-2.webp" alt="Declaração de Imposto de Renda IRPF em Resende" width="600" height="450" loading="lazy" style="border-radius: 12px; width: 100%; height: auto;">
+              </div>
+            </div>
+            <div class="col-12 col-lg-7 item-mb">
+              <h2 class="mb-3 display-2" style="font-size: 1.8rem;"><strong>Imposto de Renda e Pessoa Física em Resende</strong></h2>
+              <p class="mb-0 display-7" style="color: #1a1a1a; line-height: 1.6;">
+                Proteja o seu patrimônio conquistado e evite cair na malha fina da Receita Federal. Oferecemos assessoria especializada em Declaração de Imposto de Renda em Resende - RJ para profissionais liberais, médicos, empresários, investidores e pessoas físicas de toda a região do Sul Fluminense.<br><br>
+                • <strong>Declaração de Imposto de Renda (IRPF e IRPJ):</strong> Elaboração, cruzamento de dados patrimoniais e transmissão segura da sua declaração anual com foco em restituição máxima.<br><br>
+                • <strong>Planejamento de Tributos Individuais:</strong> Orientação fiscal estratégica para distribuição de lucros isentos, Carnê-Leão para autônomos e cálculo de ganho de capital na venda de imóveis.<br><br>
+                • <strong>Preparação e Transmissão de Declarações:</strong> Organização e conferência minuciosa de informes de rendimentos, recibos médicos e documentos bancários para total conformidade legal.
+              </p>
             </div>
           </div>
 
