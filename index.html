@@ -703,74 +703,165 @@
       </div>
     </section>
  
-      <section class="services-section scroll-reveal" id="servicos" style="padding: 5rem 0; background-color: #fafafa; content-visibility: auto; contain-intrinsic-size: 600px;">   
+    <section class="services-section scroll-reveal" id="servicos" style="padding: 3.5rem 0; background-color: #fafafa; content-visibility: auto; contain-intrinsic-size: 600px;">   
+      <style>
+        #servicos summary::-webkit-details-marker { display: none; }
+        #servicos summary::marker { display: none; content: ""; }
+        #servicos details .srv-toggle::after { content: "+"; }
+        #servicos details[open] .srv-toggle::after { content: "−"; }
+        #servicos details[open] { border-color: #147d3a !important; box-shadow: 0 6px 20px rgba(20, 125, 58, 0.08); }
+        #servicos .srv-list { list-style: none; padding: 0; margin: 1rem 0 1.2rem 0; border-top: 1px solid #f1f5f9; padding-top: 1rem; }
+        #servicos .srv-list li { position: relative; padding-left: 1.3rem; margin-bottom: 0.6rem; color: #1e293b; font-size: 0.98rem; line-height: 1.5; text-align: left; }
+        #servicos .srv-list li::before { content: "✓"; position: absolute; left: 0; color: #147d3a; font-weight: bold; }
+      </style>
+
       <div class="container">
           <div class="row justify-content-center">
-              <div class="col-12 col-lg-10">
+              <div class="col-12 col-lg-9">
                   <div class="services-box">
-                        <h2 class="display-2 text-center" style="font-weight: bold; color: #147d3a; margin-bottom: 3rem; text-align: center !important; margin-top:0;">
+                        <h2 class="display-2 text-center" style="font-weight: 700; color: #147d3a; margin-bottom: 2rem; text-align: center !important; margin-top: 0; font-size: 1.75rem !important; line-height: 1.3;">
                           Serviços de Contabilidade em Resende - RJ
                         </h2>
+
                         <div class="services-single-column display-7">
-                              <div class="services-item">
-                                <h3 style="margin: 0 0 0.6rem 0; font-size: 1.25rem; color: #147d3a; text-align: center !important;"><strong><a href="abertura-de-empresa-resende.html" class="link-servico-local" style="color: #147d3a; text-decoration: none; cursor: pointer;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">1. Abertura e Legalização de Empresas ➔</a></strong></h3><br>
-                                • Abertura de Empresas e Alteração Contratual (Abrir CNPJ)<br>
-                                • Legalização e Baixa de Empresas (Encerramento de CNPJ)<br>
-                                • Regularização de CPF e CNPJ com Pendências<br>
-                                • Desenquadramento e Regularização de MEI<br>
-                                • Emissão de Certidões Negativas
-                              </div>
-                              <div class="services-item" style="margin-top: 2.5rem;">
-                                <h3 style="margin: 0 0 0.6rem 0; font-size: 1.25rem; color: #147d3a; text-align: center !important;"><strong><a href="gestao-contabil-resende.html" class="link-servico-local" style="color: #147d3a; text-decoration: none; cursor: pointer;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">2. Gestão Contábil e Regimes Tributários ➔</a></strong></h3><br>
-                                • Contabilidade para Simples Nacional e Lucro Presumido<br>
-                                • Contabilidade para Médicos e Profissionais da Saúde<br>
-                                • Contabilidade para Advogados<br>
-                                • Contabilidade Digital e Consultoria Online<br>
-                                • Escrituração Contábil e Fiscal
-                              </div>
-                              <div class="services-item" style="margin-top: 2.5rem;">
-                                <h3 style="margin: 0 0 0.6rem 0; font-size: 1.25rem; color: #147d3a; text-align: center !important;"><strong><a href="planejamento-tributario-resende.html" class="link-servico-local" style="color: #147d3a; text-decoration: none; cursor: pointer;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">3. Estratégia e Planejamento Tributário ➔</a></strong></h3><br>
-                                • Planejamento Tributário para Empresas e Pessoa Física<br>
-                                • Recuperação de Créditos Tributários e Redução de Impostos<br>
-                                • Auditoria Contábil e Correção de Erros Fiscais<br>
-                                • Assessoria na Emissão de Notas Fiscais<br>
-                                • Consultoria Tributária para Novos Negócios
-                              </div>
-                              <div class="services-item" style="margin-top: 2.5rem;">
-                                <h3 style="margin: 0 0 0.6rem 0; font-size: 1.25rem; color: #147d3a; text-align: center !important;"><strong><a href="departamento-pessoal-e-financeiro-resende.html" class="link-servico-local" style="color: #147d3a; text-decoration: none; cursor: pointer;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">4. Departamento Pessoal e Financeiro ➔</a></strong></h3><br>
-                                • Gestão de Folha de Pagamento e eSocial<br>
-                                • Análise Financeira de Planos de Negócios<br>
-                                • Assistência em Negociação de Dívidas Tributárias<br>
-                                • Processamento de Reembolsos e Taxas
-                              </div>
-                              <div class="services-item" style="margin-top: 2.5rem;">
-                                <h3 style="margin: 0 0 0.6rem 0; font-size: 1.25rem; color: #147d3a; text-align: center !important;"><strong><a href="imposto-de-renda-e-pessoa-fisica-resende.html" class="link-servico-local" style="color: #147d3a; text-decoration: none; cursor: pointer;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">5. Imposto de Renda e Pessoa Física ➔</a></strong></h3><br>
-                                • Declaração de Imposto de Renda (IRPF e IRPJ)<br>
-                                • Planejamento de Tributos Individuais<br>
-                                • Preparação e Transmissão de Declarações
-                              </div>
-                              <div class="services-item" style="margin-top: 2.5rem;">
-                                <h3 style="margin: 0 0 0.6rem 0; font-size: 1.25rem; color: #147d3a; text-align: center !important;"><strong><a href="contabilidade-pequenas-medias-grandes-empresas-resende.html" class="link-servico-local" style="color: #147d3a; text-decoration: none; cursor: pointer;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">6. Atendimento por Porte Empresarial ➔</a></strong></h3><br>
-                                • Contabilidade para MEI e Microempresas (ME)<br>
-                                • Contabilidade para Empresas de Pequeno Porte (EPP)<br>
-                                • Assessoria Contábil para Médias e Grandes Empresas<br>
-                                • Suporte Completo para Empresas em Crescimento e Transição de Regime<br>
-                                • Consultoria Dedicada e Personalizada para Cada Fase do Negócio
-                              </div>
-                                <div class="services-item" style="margin-top: 2.5rem;">
-                                <h3 style="margin: 0 0 0.6rem 0; font-size: 1.25rem; color: #147d3a; text-align: center !important;"><strong><a href="contabilidade-para-igrejas-resende.html" class="link-servico-local" style="color: #147d3a; text-decoration: none; cursor: pointer;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">7. Contabilidade para Igrejas e Terceiro Setor ➔</a></strong></h3><br>
-                                • Abertura e Legalização de Igrejas e Organizações Religiosas<br>
-                                • Estatuto Social, Atas de Diretoria e Registro em Cartório<br>
-                                • Gestão Fiscal, Isenções e Imunidade Tributária para Templos<br>
-                                • Prestação de Contas, Balancetes e Transparência Financeira<br>
-                                • Departamento Pessoal para Pastores, Ministros e Funcionários
-                              </div>
+
+                              <details class="services-item" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.1rem 1.4rem; margin-bottom: 0.85rem; transition: all 0.2s ease;">
+                                <summary style="list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer; outline: none;">
+                                  <h3 style="margin: 0; font-size: 1.12rem !important; font-weight: 700; color: #0f172a; text-align: left; line-height: 1.35;">
+                                    1. Abertura e Legalização de Empresas
+                                  </h3>
+                                  <span class="srv-toggle" style="font-size: 1.4rem; font-weight: bold; color: #147d3a; line-height: 1; flex-shrink: 0;"></span>
+                                </summary>
+                                <ul class="srv-list">
+                                  <li>Abertura de Empresas e Alteração Contratual (Abrir CNPJ)</li>
+                                  <li>Legalização e Baixa de Empresas (Encerramento de CNPJ)</li>
+                                  <li>Regularização de CPF e CNPJ com Pendências</li>
+                                  <li>Desenquadramento e Regularização de MEI</li>
+                                  <li>Emissão de Certidões Negativas</li>
+                                </ul>
+                                <div style="text-align: left;">
+                                  <a href="abertura-de-empresa-resende.html" class="link-servico-local" style="display: inline-block; padding: 7px 16px; border-radius: 50px; background: #147d3a; color: #ffffff; font-size: 0.88rem; font-weight: 600; text-decoration: none;">Ver detalhes de Abertura de Empresas ➔</a>
+                                </div>
+                              </details>
+
+                              <details class="services-item" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.1rem 1.4rem; margin-bottom: 0.85rem; transition: all 0.2s ease;">
+                                <summary style="list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer; outline: none;">
+                                  <h3 style="margin: 0; font-size: 1.12rem !important; font-weight: 700; color: #0f172a; text-align: left; line-height: 1.35;">
+                                    2. Gestão Contábil e Regimes Tributários
+                                  </h3>
+                                  <span class="srv-toggle" style="font-size: 1.4rem; font-weight: bold; color: #147d3a; line-height: 1; flex-shrink: 0;"></span>
+                                </summary>
+                                <ul class="srv-list">
+                                  <li>Contabilidade para Simples Nacional e Lucro Presumido</li>
+                                  <li>Contabilidade para Médicos e Profissionais da Saúde</li>
+                                  <li>Contabilidade para Advogados</li>
+                                  <li>Contabilidade Digital e Consultoria Online</li>
+                                  <li>Escrituração Contábil e Fiscal</li>
+                                </ul>
+                                <div style="text-align: left;">
+                                  <a href="gestao-contabil-resende.html" class="link-servico-local" style="display: inline-block; padding: 7px 16px; border-radius: 50px; background: #147d3a; color: #ffffff; font-size: 0.88rem; font-weight: 600; text-decoration: none;">Ver detalhes de Gestão Contábil ➔</a>
+                                </div>
+                              </details>
+                          
+                              <details class="services-item" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.1rem 1.4rem; margin-bottom: 0.85rem; transition: all 0.2s ease;">
+                                <summary style="list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer; outline: none;">
+                                  <h3 style="margin: 0; font-size: 1.12rem !important; font-weight: 700; color: #0f172a; text-align: left; line-height: 1.35;">
+                                    3. Estratégia e Planejamento Tributário
+                                  </h3>
+                                  <span class="srv-toggle" style="font-size: 1.4rem; font-weight: bold; color: #147d3a; line-height: 1; flex-shrink: 0;"></span>
+                                </summary>
+                                <ul class="srv-list">
+                                  <li>Planejamento Tributário para Empresas e Pessoa Física</li>
+                                  <li>Recuperação de Créditos Tributários e Redução de Impostos</li>
+                                  <li>Auditoria Contábil e Correção de Erros Fiscais</li>
+                                  <li>Assessoria na Emissão de Notas Fiscais</li>
+                                  <li>Consultoria Tributária para Novos Negócios</li>
+                                </ul>
+                                <div style="text-align: left;">
+                                  <a href="planejamento-tributario-resende.html" class="link-servico-local" style="display: inline-block; padding: 7px 16px; border-radius: 50px; background: #147d3a; color: #ffffff; font-size: 0.88rem; font-weight: 600; text-decoration: none;">Ver detalhes de Planejamento Tributário ➔</a>
+                                </div>
+                              </details>
+
+                              <details class="services-item" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.1rem 1.4rem; margin-bottom: 0.85rem; transition: all 0.2s ease;">
+                                <summary style="list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer; outline: none;">
+                                  <h3 style="margin: 0; font-size: 1.12rem !important; font-weight: 700; color: #0f172a; text-align: left; line-height: 1.35;">
+                                    4. Departamento Pessoal e Financeiro
+                                  </h3>
+                                  <span class="srv-toggle" style="font-size: 1.4rem; font-weight: bold; color: #147d3a; line-height: 1; flex-shrink: 0;"></span>
+                                </summary>
+                                <ul class="srv-list">
+                                  <li>Gestão de Folha de Pagamento e eSocial</li>
+                                  <li>Análise Financeira de Planos de Negócios</li>
+                                  <li>Assistência em Negociação de Dívidas Tributárias</li>
+                                  <li>Processamento de Reembolsos e Taxas</li>
+                                </ul>
+                                <div style="text-align: left;">
+                                  <a href="departamento-pessoal-e-financeiro-resende.html" class="link-servico-local" style="display: inline-block; padding: 7px 16px; border-radius: 50px; background: #147d3a; color: #ffffff; font-size: 0.88rem; font-weight: 600; text-decoration: none;">Ver detalhes de Departamento Pessoal ➔</a>
+                                </div>
+                              </details>
+                          
+                              <details class="services-item" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.1rem 1.4rem; margin-bottom: 0.85rem; transition: all 0.2s ease;">
+                                <summary style="list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer; outline: none;">
+                                  <h3 style="margin: 0; font-size: 1.12rem !important; font-weight: 700; color: #0f172a; text-align: left; line-height: 1.35;">
+                                    5. Imposto de Renda e Pessoa Física
+                                  </h3>
+                                  <span class="srv-toggle" style="font-size: 1.4rem; font-weight: bold; color: #147d3a; line-height: 1; flex-shrink: 0;"></span>
+                                </summary>
+                                <ul class="srv-list">
+                                  <li>Declaração de Imposto de Renda (IRPF e IRPJ)</li>
+                                  <li>Planejamento de Tributos Individuais</li>
+                                  <li>Preparação e Transmissão de Declarações</li>
+                                </ul>
+                                <div style="text-align: left;">
+                                  <a href="imposto-de-renda-e-pessoa-fisica-resende.html" class="link-servico-local" style="display: inline-block; padding: 7px 16px; border-radius: 50px; background: #147d3a; color: #ffffff; font-size: 0.88rem; font-weight: 600; text-decoration: none;">Ver detalhes de Imposto de Renda ➔</a>
+                                </div>
+                              </details>
+
+                              <details class="services-item" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.1rem 1.4rem; margin-bottom: 0.85rem; transition: all 0.2s ease;">
+                                <summary style="list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer; outline: none;">
+                                  <h3 style="margin: 0; font-size: 1.12rem !important; font-weight: 700; color: #0f172a; text-align: left; line-height: 1.35;">
+                                    6. Atendimento por Porte Empresarial
+                                  </h3>
+                                  <span class="srv-toggle" style="font-size: 1.4rem; font-weight: bold; color: #147d3a; line-height: 1; flex-shrink: 0;"></span>
+                                </summary>
+                                <ul class="srv-list">
+                                  <li>Contabilidade para MEI e Microempresas (ME)</li>
+                                  <li>Contabilidade para Empresas de Pequeno Porte (EPP)</li>
+                                  <li>Assessoria Contábil para Médias e Grandes Empresas</li>
+                                  <li>Suporte Completo para Empresas em Crescimento e Transição de Regime</li>
+                                  <li>Consultoria Dedicada e Personalizada para Cada Fase do Negócio</li>
+                                </ul>
+                                <div style="text-align: left;">
+                                  <a href="contabilidade-pequenas-medias-grandes-empresas-resende.html" class="link-servico-local" style="display: inline-block; padding: 7px 16px; border-radius: 50px; background: #147d3a; color: #ffffff; font-size: 0.88rem; font-weight: 600; text-decoration: none;">Ver detalhes por Porte Empresarial ➔</a>
+                                </div>
+                              </details>
+
+                              <details class="services-item" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.1rem 1.4rem; margin-bottom: 0; transition: all 0.2s ease;">
+                                <summary style="list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer; outline: none;">
+                                  <h3 style="margin: 0; font-size: 1.12rem !important; font-weight: 700; color: #0f172a; text-align: left; line-height: 1.35;">
+                                    7. Contabilidade para Igrejas e Terceiro Setor
+                                  </h3>
+                                  <span class="srv-toggle" style="font-size: 1.4rem; font-weight: bold; color: #147d3a; line-height: 1; flex-shrink: 0;"></span>
+                                </summary>
+                                <ul class="srv-list">
+                                  <li>Abertura e Legalização de Igrejas e Organizações Religiosas</li>
+                                  <li>Estatuto Social, Atas de Diretoria e Registro em Cartório</li>
+                                  <li>Gestão Fiscal, Isenções e Imunidade Tributária para Templos</li>
+                                  <li>Prestação de Contas, Balancetes e Transparência Financeira</li>
+                                  <li>Departamento Pessoal para Pastores, Ministros e Funcionários</li>
+                                </ul>
+                                <div style="text-align: left;">
+                                  <a href="contabilidade-para-igrejas-resende.html" class="link-servico-local" style="display: inline-block; padding: 7px 16px; border-radius: 50px; background: #147d3a; color: #ffffff; font-size: 0.88rem; font-weight: 600; text-decoration: none;">Ver detalhes para Igrejas e Terceiro Setor ➔</a>
+                                </div>
+                              </details>
+
                         </div>
                   </div>
               </div>
           </div>
       </div>
     </section>
+
  
     <section id="fale-conosco" class="scroll-reveal" style="padding: 5rem 0; background-color: #f1f3f5;">
       <div class="container">
