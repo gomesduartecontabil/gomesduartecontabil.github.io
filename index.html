@@ -510,55 +510,123 @@
       </div>
     </section>
 
-    <!-- 🛠️ CORREÇÃO REALIZADA: Div Centralizada e Atributos de Estilo Proporcional para o Logo -->
-    <div class="scroll-reveal" style="width:100%; display:flex; justify-content:center; margin: 20px 0;">
-      <img src="assets/images/logotipo-gd-contabil-1-circulo.webp" alt="Logotipo circular da empresa Gomes Duarte Assessoria Contábil" width="250" height="250" class="img-logo-middle" style="object-fit: contain; height: auto !important;" loading="lazy">
-    </div>
+    <section class="article2 cid-vcK3lIp0C8" id="article02-3" style="padding: 3rem 0;">
+      <style>
+        #article02-3 input[type="radio"] { display: none; }
         
-    <section class="article2 cid-vcK3lIp0C8" id="article02-3" style="padding: 2rem 0;">
-      <div class="container">
-        <div class="row justify-content-center" style="align-items: center;">
-          <div class="col-12 col-lg-6 item-mb scroll-reveal">
-            <div class="image-wrapper">
-              <img src="assets/images/3-imagem-de-sessao-3-2.webp" alt="Gráficos analíticos e documentos de planejamento estratégico" width="600" height="450" loading="lazy">
-            </div>
-          </div>
-          <div class="col-12 col-lg-6 item-mb scroll-reveal">
-            <h2 class="mb-4 display-2"><strong>Crescimento Não é Sorte. É Estratégia.</strong></h2>
-            <p class="mb-4 display-5" style="color: #1a1a1a;">Oferecemos planejamento tributário avançado para empresas em Resende - RJ, visando a redução legal de impostos no Simples Nacional e Lucro Presumido, com acompanhamento próximo e especializado.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+        #article02-3 .gd-pill-labels {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 10px;
+          margin-bottom: 2rem;
+        }
+        #article02-3 .gd-pill-labels label {
+          padding: 10px 20px;
+          border-radius: 50px;
+          border: 1px solid #cbd5e1;
+          background: #ffffff;
+          color: #1a202c;
+          font-weight: 600;
+          font-size: 0.95rem;
+          cursor: pointer;
+          transition: all 0.2s ease;
+          margin: 0;
+        }
+        #article02-3 .gd-pill-labels label:hover {
+          background: #f1f5f9;
+        }
 
-    <section class="article4 cid-vcK3m3XBjl" id="article04-4" style="padding: 2rem 0;">
-      <div class="container">
-        <div class="row justify-content-center" style="align-items: center;">
-          <div class="col-12 col-lg-6 item-mb scroll-reveal">
-            <div class="image-wrapper">
-              <img src="assets/images/banner-1920-site-3.webp" alt="Profissionais analisando relatórios e oportunidades contábeis" width="665" height="374" loading="lazy">
-            </div>
-          </div>
-          <div class="col-12 col-lg-6 item-mb scroll-reveal">
-            <h2 class="mb-4 display-2"><strong>Transformamos Números em Oportunidades.</strong></h2>
-            <p class="mb-4 display-5" style="color: #1a1a1a;">Analisamos profundamente a operação do seu negócio para gerar economia fiscal, aumento real da margem de lucro e novas oportunidades de expansão no mercado do Sul Fluminense.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+        #gd-slide-1:checked ~ .gd-pill-labels label[for="gd-slide-1"],
+        #gd-slide-2:checked ~ .gd-pill-labels label[for="gd-slide-2"],
+        #gd-slide-3:checked ~ .gd-pill-labels label[for="gd-slide-3"] {
+          background: #1a202c;
+          color: #ffffff;
+          border-color: #1a202c;
+        }
 
-    <section class="article2 cid-vcK3mDDxK2" id="article02-5" style="padding: 2rem 0;">
-      <div class="container">
-        <div class="row justify-content-center" style="align-items: center;">
-          <div class="col-12 col-lg-6 item-mb scroll-reveal">
-            <div class="image-wrapper">
-              <img src="assets/images/1-imagem-de-sessao-3.webp" alt="Interface de software moderno de contabilidade digital" width="600" height="450" loading="lazy">
+        #article02-3 .gd-slide-panel {
+          display: none;
+          animation: gdFadeIn 0.35s ease;
+        }
+        #gd-slide-1:checked ~ .gd-slides-wrapper #panel-1,
+        #gd-slide-2:checked ~ .gd-slides-wrapper #panel-2,
+        #gd-slide-3:checked ~ .gd-slides-wrapper #panel-3 {
+          display: flex;
+        }
+
+        @keyframes gdFadeIn {
+          from { opacity: 0; transform: translateY(6px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 768px) {
+          #article02-3 .gd-pill-labels {
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            justify-content: flex-start;
+            padding-bottom: 8px;
+          }
+          #article02-3 .gd-pill-labels label {
+            white-space: nowrap;
+          }
+        }
+      </style>
+
+      <div class="container scroll-reveal" style="background: #f8fafc; border-radius: 16px; padding: 2.5rem 1.5rem; border: 1px solid #e2e8f0;">
+        
+        <div style="display: flex; justify-content: center; margin-bottom: 1.2rem;">
+          <img src="assets/images/logotipo-gd-contabil-1-circulo.webp" alt="Logotipo circular da empresa Gomes Duarte Assessoria Contábil" width="95" height="95" class="img-logo-middle" style="object-fit: contain; height: auto !important;" loading="lazy">
+        </div>
+
+        <input type="radio" name="gd-destaques" id="gd-slide-1" checked>
+        <input type="radio" name="gd-destaques" id="gd-slide-2">
+        <input type="radio" name="gd-destaques" id="gd-slide-3">
+
+        <div class="gd-pill-labels">
+          <label for="gd-slide-1">1. Estratégia Tributária</label>
+          <label for="gd-slide-2">2. Lucro e Expansão</label>
+          <label for="gd-slide-3">3. Contabilidade Digital</label>
+        </div>
+
+        <div class="gd-slides-wrapper">
+          
+          <div class="row justify-content-center gd-slide-panel" id="panel-1" style="align-items: center;">
+            <div class="col-12 col-lg-6 item-mb">
+              <div class="image-wrapper">
+                <img src="assets/images/3-imagem-de-sessao-3-2.webp" alt="Gráficos analíticos e documentos de planejamento estratégico" width="600" height="450" loading="lazy" style="border-radius: 12px;">
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 item-mb">
+              <h2 class="mb-4 display-2"><strong>Crescimento Não é Sorte. É Estratégia.</strong></h2>
+              <p class="mb-4 display-5" style="color: #1a1a1a;">Oferecemos planejamento tributário avançado para empresas em Resende - RJ, visando a redução legal de impostos no Simples Nacional e Lucro Presumido, com acompanhamento próximo e especializado.</p>
             </div>
           </div>
-          <div class="col-12 col-lg-6 item-mb scroll-reveal">
-            <h2 class="mb-4 display-2"><strong>O Novo Padrão em Contabilidade Digital.</strong></h2>
-            <p class="mb-4 display-5" style="color: #1a1a1a;">Unimos atendimento ágil via WhatsApp, tecnologia de ponta e foco total em performance. Nosso escritório em Resende não entrega apenas relatórios — entrega vantagem competitiva para o seu negócio.</p>
+
+          <div class="row justify-content-center gd-slide-panel" id="panel-2" style="align-items: center;">
+            <div class="col-12 col-lg-6 item-mb">
+              <div class="image-wrapper">
+                <img src="assets/images/banner-1920-site-3.webp" alt="Profissionais analisando relatórios e oportunidades contábeis" width="665" height="374" loading="lazy" style="border-radius: 12px;">
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 item-mb">
+              <h2 class="mb-4 display-2"><strong>Transformamos Números em Oportunidades.</strong></h2>
+              <p class="mb-4 display-5" style="color: #1a1a1a;">Analisamos profundamente a operação do seu negócio para gerar economia fiscal, aumento real da margem de lucro e novas oportunidades de expansão no mercado do Sul Fluminense.</p>
+            </div>
           </div>
+
+          <div class="row justify-content-center gd-slide-panel" id="panel-3" style="align-items: center;">
+            <div class="col-12 col-lg-6 item-mb">
+              <div class="image-wrapper">
+                <img src="assets/images/1-imagem-de-sessao-3.webp" alt="Interface de software moderno de contabilidade digital" width="600" height="450" loading="lazy" style="border-radius: 12px;">
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 item-mb">
+              <h2 class="mb-4 display-2"><strong>O Novo Padrão em Contabilidade Digital.</strong></h2>
+              <p class="mb-4 display-5" style="color: #1a1a1a;">Unimos atendimento ágil via WhatsApp, tecnologia de ponta e foco total em performance. Nosso escritório em Resende não entrega apenas relatórios — entrega vantagem competitiva para o seu negócio.</p>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
